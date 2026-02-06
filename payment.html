@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EasyCar Hire | Payment Confirmation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <h1>EasyCar Hire</h1>
+  <nav>
+    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+    <a href="cars.html"><i class="fas fa-car"></i> Cars</a>
+    <a href="book.html"><i class="fas fa-calendar-alt"></i> Book Now</a>
+    <a href="weather.html"><i class="fas fa-cloud"></i> Weather</a>
+    <a href="contact.html"><i class="fas fa-phone"></i> Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h2><i class="fas fa-check-circle" style="color: green;"></i> Payment Processed Successfully!</h2>
+    <p>Thank you for your booking. Your payment has been confirmed and your car reservation is now active.</p>
+    <div style="background: #f9f9f9; padding: 20px; border-radius: 10px; margin: 20px 0;">
+      <h3>Payment Details</h3>
+      <p><strong>Transaction ID:</strong> TXN-123456789</p>
+      <p><strong>Amount Paid:</strong> £<span id="amountPaid">0.00</span></p>
+      <p><strong>Payment Method:</strong> Credit Card (**** **** **** 1234)</p>
+      <p><strong>Date & Time:</strong> October 10, 2023 at 14:30</p>
+      <p><strong>Booking Reference:</strong> BK-987654321</p>
+    </div>
+    <p>You will receive a confirmation email shortly with all the details and pickup instructions.</p>
+    <div id="receipt"></div>
+    <div style="text-align: center; margin-top: 30px;">
+      <a href="index.html" class="cta-button">Return to Home</a>
+      <a href="book.html" class="cta-button" style="margin-left: 10px;">Book Another Car</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2026 EasyCar Hire</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

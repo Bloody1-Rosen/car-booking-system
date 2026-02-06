@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EasyCar Hire | Book Now</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <h1>EasyCar Hire</h1>
+  <nav>
+    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+    <a href="cars.html"><i class="fas fa-car"></i> Cars</a>
+    <a href="book.html"><i class="fas fa-calendar-alt"></i> Book Now</a>
+    <a href="weather.html"><i class="fas fa-cloud"></i> Weather</a>
+    <a href="contact.html"><i class="fas fa-phone"></i> Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h2>Book a Car</h2>
+    <form id="bookingForm">
+      <label>Full Name</label>
+      <input type="text" id="name" required />
+
+      <label>Email</label>
+      <input type="email" id="email" required />
+
+      <label>Phone</label>
+      <input type="tel" id="phone" required />
+
+      <label>Select Car Type</label>
+      <select id="car" required>
+        <option value="">-- Loading cars... --</option>
+      </select>
+
+      <label>Number of Days</label>
+      <input type="number" id="days" min="1" required />
+
+      <button type="submit">Proceed to Checkout</button>
+    </form>
+    <div id="checkoutSummary" style="display:none;">
+      <h3>Checkout Summary</h3>
+      <p id="summaryDetails"></p>
+      <button id="proceedToCheckout">Proceed to Checkout</button>
+      <button id="editBooking" style="margin-left: 10px;">Edit Booking</button>
+    </div>
+    <div id="checkoutForm" style="display:none;">
+      <h3>Payment Details</h3>
+      <form id="paymentForm">
+        <label>Card Number</label>
+        <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" required />
+
+        <label>Expiry Date</label>
+        <input type="text" id="expiryDate" placeholder="MM/YY" required />
+
+        <label>CVV</label>
+        <input type="text" id="cvv" placeholder="123" required />
+
+        <label>Billing Address</label>
+        <input type="text" id="billingAddress" placeholder="Street Address" required />
+
+        <button type="submit">Pay Now</button>
+      </form>
+    </div>
+    <p id="result"></p>
+  </div>
+  <a href="index.html" class="cta-button">Return to Home</a>
+</div>
+
+<footer>
+  <p>&copy; 2026 EasyCar Hire</p>
+</footer>
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EasyCar Hire | Cars</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <h1>EasyCar Hire</h1>
+  <nav>
+    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+    <a href="cars.html"><i class="fas fa-car"></i> Cars</a>
+    <a href="book.html"><i class="fas fa-calendar-alt"></i> Book Now</a>
+    <a href="weather.html"><i class="fas fa-cloud"></i> Weather</a>
+    <a href="contact.html"><i class="fas fa-phone"></i> Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Available Cars</h2>
+  <div id="loading-spinner" style="text-align: center; padding: 20px;">
+    <p>Loading cars from API...</p>
+  </div>
+  <div class="car-grid" id="car-grid-api">
+    <!-- Cars loaded from API will appear here -->
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2026 EasyCar Hire</p>
+</footer>
+<script src="script.js"></script>
+<script>
+  // Load cars from API when page loads
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', loadCarsFromAPI);
+  } else {
+    loadCarsFromAPI();
+  }
+</script>
+</body>
+</html>

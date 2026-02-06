@@ -1,0 +1,88 @@
+<!-- This is the main HTML file for the home page of EasyCar Hire website -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta tags for character encoding and responsive design -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Page title shown in browser tab -->
+  <title>EasyCar Hire | Home</title>
+  <!-- Link to Font Awesome icons library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <!-- Link to our custom CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <h1>EasyCar Hire</h1>
+  <nav>
+    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+    <a href="cars.html"><i class="fas fa-car"></i> Cars</a>
+    <a href="book.html"><i class="fas fa-calendar-alt"></i> Book Now</a>
+    <a href="weather.html"><i class="fas fa-cloud"></i> Weather</a>
+    <a href="contact.html"><i class="fas fa-phone"></i> Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Drive Your Dreams with EasyCar Hire! 🚗💨</h2>
+    <p>Experience the thrill of the open road with our premium fleet. From sleek sedans to powerful SUVs, find the perfect car for your adventure. Book now and start your journey!</p>
+    <a href="book.html" class="cta-button">Book Your Car Now</a>
+  </div>
+</section>
+
+<div class="container">
+  <div class="features">
+    <div class="feature-card">
+      <i class="fas fa-car"></i>
+      <h3>Diverse Fleet</h3>
+      <p>Choose from economy, SUV, and luxury cars to match your style and needs.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-shield-alt"></i>
+      <h3>Fully Insured</h3>
+      <p>All vehicles are comprehensively insured and regularly maintained for your safety.</p>
+    </div>
+    <div class="feature-card">
+      <i class="fas fa-clock"></i>
+      <h3>Flexible Booking</h3>
+      <p>Book for a day, week, or month with easy online reservations and 24/7 support.</p>
+    </div>
+  </div>
+
+  <!-- Featured Cars Section -->
+  <div class="featured-cars">
+    <h2>Featured Cars</h2>
+    <div class="car-grid">
+      <div class="card">
+        <h3>Mercedes-Benz C-Class</h3>
+        <p>Luxury sedan with premium features.</p>
+        <p><strong>Price:</strong> £80/day</p>
+        <button class="add-favourite" data-car="Mercedes-Benz C-Class">Add to Favourites</button>
+      </div>
+      <div class="card">
+        <h3>Toyota Corolla</h3>
+        <p>Reliable economy car for everyday use.</p>
+        <p><strong>Price:</strong> £30/day</p>
+        <button class="add-favourite" data-car="Toyota Corolla">Add to Favourites</button>
+      </div>
+      <div class="card">
+        <h3>Jeep Grand Cherokee</h3>
+        <p>Powerful SUV for adventure seekers.</p>
+        <p><strong>Price:</strong> £50/day</p>
+        <button class="add-favourite" data-car="Jeep Grand Cherokee">Add to Favourites</button>
+      </div>
+    </div>
+  </div>
+
+
+</div>
+
+<footer>
+  <p>&copy; 2026 EasyCar Hire</p>
+</footer>
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
